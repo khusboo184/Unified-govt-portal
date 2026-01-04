@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Unified Government Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+  <!-- Login Section -->
+  <section id="login-page">
+    <h1>Government of India</h1>
+    <h2>Citizen Login</h2>
+    <form id="login-form">
+      <label for="nid">National ID:</label><br>
+      <input type="text" id="nid" name="nid" required><br><br>
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password" required><br><br>
+      <button type="submit">Login</button>
+    </form>
+    <p id="login-error" style="color: red; display: none;">Invalid credentials. Try again.</p>
+  </section>
+
+  <!-- Main Website Content (Hidden at first) -->
+  <div id="main-content" style="display: none;">
+
+    <header>
+      <h1>Government of India</h1>
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#departments">Departments</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Logout</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+
+     <section id="hero">
+        <h2>Welcome to the Unified Government Portal</h2>
+        <p>Access all national, state, and local government services in one place.</p>
+      </section>
+      
+
+      <section id="news-ticker">
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <div class="ticker-item">⚠️ National Digital ID registration now open across all states.</div>
+      <div class="ticker-item">📢 Revised Tax Policy 2025 effective from September 1.</div>
+      <div class="ticker-item">🎓 Scholarship application deadline extended to October 15.</div>
+      <div class="ticker-item">💉 Free COVID-19 booster shots now available at all government hospitals.</div>
+      <div class="ticker-item">📄 New birth/death certificate online services launched.</div>
+    </div>
+  </div>
+</section>
+
+
+<nav class="navbar">
+  <div class="logo">GovPortal</div>
+
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#departments">Departments</a></li>
+    <li><a href="#dashboard">Notifications</a></li>
+
+    <li class="dropdown">
+      <a href="#">Account ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="#">Profile</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#" id="logout-btn">Logout</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+      <section id="services">
+        <h2>Popular Services</h2>
+        <ul>
+          <li><a href="#">Apply for Passport</a></li>
+          <li><a href="#">File Taxes</a></li>
+          <li><a href="#">Check Voter Registration</a></li>
+          <li><a href="#">Renew Driver’s License</a></li>
+          <li><a href="#">Access Health Services</a></li>
+        </ul>
+      </section>
+
+      <section id="departments">
+        <h2>Government Departments</h2>
+        <ul>
+          <li><a href="#">Ministry of Health</a></li>
+          <li><a href="#">Ministry of Education</a></li>
+          <li><a href="#">Ministry of Transport</a></li>
+          <li><a href="#">Ministry of Finance</a></li>
+          <li><a href="#">More Departments</a></li>
+        </ul>
+      </section>
+
+      <section id="news">
+        <h2>Latest News & Updates</h2>
+        <article>
+          <h3>National Digital ID Rollout Begins</h3>
+          <p>Starting next week, citizens can register for the new digital ID...</p>
+        </article>
+        <article>
+          <h3>New Tax Policy Announced</h3>
+          <p>The Ministry of Finance has released updates to the 2025 tax policy...</p>
+        </article>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Government Helpdesk</h2>
+        <p>Email: helpdesk@gov.example</p>
+        <p>Phone: 123-456-7890</p>
+        <p>Live Chat: <a href="#">Start Chat</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Government of India. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> | <a href="#">Accessibility</a> | <a href="#">Site Map</a></p>
+    </footer>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
